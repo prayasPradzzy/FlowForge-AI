@@ -157,4 +157,5 @@ MIT License — free to use, modify, and build upon.
 🙌 Author
 
 Created by Pradzzy
+
 If you found this helpful, ⭐ star the repo and connect on LinkedIn!
